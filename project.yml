@@ -1,0 +1,23 @@
+name: DnevnikVZL
+
+options:
+  deploymentTarget:
+    iOS: "16.0"
+
+targets:
+  DnevnikVZL:
+    type: application
+    platform: iOS
+    sources:
+      - DnevnikVZL.swift
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.dnevnikvzl.app
+        PRODUCT_NAME: DnevnikVZL
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: "Дневник ВЗЛ"
+21:51
+
+
